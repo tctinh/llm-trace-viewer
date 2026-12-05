@@ -47,7 +47,18 @@ export interface TraceWithObservations extends Trace {
   observations: Observation[];
 }
 
-export type ObservationType = 'SPAN' | 'GENERATION' | 'EVENT';
+// Observations API v2 also reports chain/tool/agent style observations.
+export type ObservationType =
+  | 'SPAN'
+  | 'GENERATION'
+  | 'EVENT'
+  | 'CHAIN'
+  | 'AGENT'
+  | 'TOOL'
+  | 'RETRIEVER'
+  | 'EMBEDDING'
+  | 'EVALUATOR'
+  | 'GUARDRAIL';
 export type ObservationLevel = 'DEBUG' | 'DEFAULT' | 'WARNING' | 'ERROR';
 
 export interface ObservationUsage {

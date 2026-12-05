@@ -5,3 +5,4 @@ dist/
 .vscode-test/
 .hive/
 langfuse/
+out-test/

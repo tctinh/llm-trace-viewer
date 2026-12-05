@@ -38,7 +38,8 @@
     "compile": "webpack --mode production",
     "watch": "webpack --mode development --watch",
     "lint": "eslint src --ext ts",
-    "package": "vsce package"
+    "package": "vsce package",
+    "test": "tsc -p tsconfig.json --outDir out-test && node --test out-test/core/observationsV2.test.js"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
